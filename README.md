@@ -8,7 +8,7 @@ Eine Sammlung meiner öffentlichen Ressourcen zu IT, Softwareentwicklung und Leh
 
 ## Fachbuch
 
-[JavaScript/Ajax-Bibliothek jQuery](https://books.google.de/books?id=YJJrDAAAQBAJ&printsec=frontcover)
+[jQuery in der Praxis](https://books.google.de/books?id=YJJrDAAAQBAJ&printsec=frontcover)
 
 ## Artikel über Sonoscope
 
