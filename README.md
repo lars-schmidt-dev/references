@@ -20,4 +20,3 @@ Eine Sammlung meiner öffentlichen Ressourcen zu IT, Softwareentwicklung und Leh
 ## Weitere Profile
 
 - [LinkedIn](https://www.linkedin.com/in/lars-schmidt-dsv)
-- [GitHub](https://github.com/lars-schmidt-dev)
